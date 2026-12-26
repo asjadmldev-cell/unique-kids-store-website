@@ -73,7 +73,10 @@ try {
   assert.equal(home.status, 200);
   const html = await home.text();
   assert.match(html, /Happy New Year/);
-  assert.doesNotMatch(html, /Cuddle Buddy Soft Teddy Bear/);
+  assert.equal((html.match(/data-collection="/g) ?? []).length, 5);
+  assert.equal((html.match(/<article class="product-card /g) ?? []).length, 100);
+  assert.doesNotMatch(html, /New products for this collection are on their way/);
+  assert.match(html, /\/images\/catalogue\//);
   assert.match(html, /name="robots" content="noindex, nofollow"/);
   assert.equal(home.headers.get("x-content-type-options"), "nosniff");
   assert.equal(home.headers.get("x-frame-options"), "DENY");
@@ -101,6 +104,7 @@ try {
   assert.equal((await request("/api/admin/products")).status, 401);
   for (const route of [
     "/products",
+    "/products/cloud-comfort-feeding-set",
     "/categories",
     "/cart",
     "/wishlist",

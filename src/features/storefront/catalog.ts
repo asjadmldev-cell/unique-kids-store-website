@@ -428,13 +428,14 @@ const demoProducts: Product[] = [
   },
 ];
 
-// Synthetic products are a local development preview only. Never seed or sell them.
-export const isDesignPreview = process.env.NODE_ENV !== "production";
+// Keep the bundled display catalogue available in both development and deployed builds.
+// getStoreCatalog prefers published database products when available. These fallback
+// items retain their demo labels and do not represent sellable stock.
 export const expandedDemoProducts: Product[] = expandDemoCatalog(
   demoProducts,
   categories,
 ).map(product => ({ ...product, imageUrl: generatedProductImage(product.slug) || product.imageUrl }));
-export const products: Product[] = isDesignPreview ? expandedDemoProducts : [];
+export const products: Product[] = expandedDemoProducts;
 export const ages = [
   {
     id: "0-1",

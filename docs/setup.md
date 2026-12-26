@@ -2,7 +2,7 @@
 
 ## Implemented scope
 
-The foundation and customer storefront design preview are runnable. The local development server shows sample products and functional local shopping interactions. Production rendering excludes sample products. The administrator portal and local OTP customer login are implemented with Better Auth and database sessions. Order placement and payment checkout remain unavailable. Local OTP requires `LOCAL_CUSTOMER_OTP="true"` and a loopback APP_URL in development; no SMS is sent. See [the storefront notes](storefront-design.md).
+The foundation and customer storefront design preview are runnable. Local and production deployments show the bundled 325-product display catalogue when no database is configured or no published products are returned. Its images ship with the application. Published database products take precedence; database demo records remain excluded from production queries. The administrator portal and local OTP customer login are implemented with Better Auth and database sessions. Order placement and payment checkout remain unavailable. Local OTP requires `LOCAL_CUSTOMER_OTP="true"` and a loopback APP_URL in development; no SMS is sent. See [the storefront notes](storefront-design.md).
 
 ## Prerequisites and exact versions
 

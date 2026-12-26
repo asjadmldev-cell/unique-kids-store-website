@@ -6,7 +6,7 @@ Indian baby products, toys, and kids fashion commerce platform.
 
 The responsive customer storefront and protected administrator portal are implemented. The official supplied logo appears on both. Admin includes real database-backed products, categories, inventory, order fulfilment, customers, payments, coupons, homepage banners, staff access, activity and settings.
 
-Published admin products appear on the storefront. The local catalogue contains 325 labelled demo products across 13 categories (25 each), with a 100-product homepage collection. Demo products are excluded from production. Cart/address storage remains local to the browser. Customer checkout cannot create an order or collect payment yet.
+Published admin products appear on the storefront. The bundled catalogue contains 325 labelled demo products across 13 categories (25 each), with five homepage collections of 20 products. It is available locally and on deployed sites when no database is configured or no published products are returned. Product artwork is included in `public/images/catalogue` and needs no external image service. Published database products take precedence over this display catalogue. Cart/address storage remains local to the browser. Customer checkout cannot create an order or collect payment yet.
 
 ## Run locally
 
