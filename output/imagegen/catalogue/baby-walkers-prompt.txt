@@ -1,0 +1,9 @@
+Use case: product-mockup. ONE high-resolution square studio photography sprite atlas, EXACTLY 5 columns by 5 rows of equal-sized square cells. 25 independent catalog product photos. Pure white backgrounds, soft small realistic contact shadows. Each full item is centered within its own cell, 15% white padding on all sides, never crossing a cell boundary. No text labels, no brand names, no watermarks, no borders, no people. Real fabric, wood and plastic textures, realistic physical objects, professional ecommerce photography not illustrations. Exact row-major placement:
+Category: Baby Walkers.
+ROW 1: column 1: Happy Steps Baby Activity Walker; column 2: Little Steps Activity Walker; column 3: Happy Wheels Baby Walker; column 4: Rainbow Play Tray Walker; column 5: Tiny Explorer Push Walker.
+ROW 2: column 1: First Steps Musical Walker; column 2: Sunny Day Baby Activity Walker; column 3: Little Duck Learning Walker; column 4: Cloud Comfort Baby Walker; column 5: Junior Steps Play Walker.
+ROW 3: column 1: Starry Fun Activity Walker; column 2: Little Learner Sit-to-Stand Toy; column 3: Tiny Trails Walker; column 4: Happy Baby Activity Station; column 5: Rainbow Discovery Push Toy.
+ROW 4: column 1: First Adventure Baby Walker; column 2: Little Wheels Activity Centre; column 3: Daisy Day Play Walker; column 4: Tiny Steps Explorer Walker; column 5: Junior Playtime Push Walker.
+ROW 5: column 1: Soft Colour Activity Walker; column 2: Little Sunshine Baby Walker; column 3: Everyday Discovery Walker; column 4: Baby Steps Activity Toy; column 5: First Journey Push Walker.
+Every product differs in silhouette, details and tasteful colourway, matched to its name. Keep each entire object inside its own equal square cell.
+Square 5x5 regular grid, highest square resolution.

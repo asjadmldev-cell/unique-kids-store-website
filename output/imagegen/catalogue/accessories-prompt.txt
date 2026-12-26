@@ -1,0 +1,9 @@
+Use case: product-mockup. Generate ONE high-resolution SQUARE photography sprite sheet: EXACTLY 5 columns by 5 rows, 25 equal square cells. Each cell contains a standalone photorealistic ecommerce product photo on a pure white background. No visible grid lines. No text, typography, watermarks, branding or people. Soft studio light and realistic physical materials. Center each full product inside its equal cell with 15 percent white safety margin; nothing crosses into neighboring cells. The items must remain separate and varied. Precisely obey this row-major placement:
+Category: Accessories.
+ROW 1: column 1: Bunny Bestie Mini Kids Backpack; column 2: Little Bunny Preschool Backpack; column 3: Rainbow Adventure School Bag; column 4: Tiny Explorer Lunch Bag; column 5: Rosy Day Mini Backpack.
+ROW 2: column 1: Little Star Pencil Pouch; column 2: Junior Travel Backpack; column 3: Happy Bunny Water Bottle Bag; column 4: Weekend Adventure Kids Bag; column 5: Mini Art Supply Pouch.
+ROW 3: column 1: Little Rainbow Drawstring Bag; column 2: Junior Picnic Lunch Kit; column 3: Tiny Traveller Shoulder Bag; column 4: Daisy Day School Backpack; column 5: Starry Sky Mini Backpack.
+ROW 4: column 1: Everyday Kids Storage Pouch; column 2: Little Explorer Cap Set; column 3: Rosy Bow Hair Accessories; column 4: Junior Travel Organiser; column 5: Animal Friends Pencil Case.
+ROW 5: column 1: Mini Adventure Carry Bag; column 2: Little Sunshine Hat; column 3: Kids Essentials Gift Pouch; column 4: Tiny School Day Backpack; column 5: Happy Trails Bottle Holder.
+Show actual physical children's products, not icons or cartoons. Colours can be cheerful, material surfaces must look photographic.
+The final picture must be a perfectly regular square 5x5 atlas with 25 images, not a single scene.

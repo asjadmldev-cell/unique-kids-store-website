@@ -1,0 +1,9 @@
+Use case: product-mockup. ONE high-resolution square studio photography sprite atlas, EXACTLY 5 columns by 5 rows of equal-sized square cells. 25 independent catalog product photos. Pure white backgrounds, soft small realistic contact shadows. Each full item is centered within its own cell, 15% white padding on all sides, never crossing a cell boundary. No text labels, no brand names, no watermarks, no borders, no people. Real fabric, wood and plastic textures, realistic physical objects, professional ecommerce photography not illustrations. Exact row-major placement:
+Category: Cradles & Bassinets.
+ROW 1: column 1: Cloud Nest Baby Cradle; column 2: Little Dream Nursery Bassinet; column 3: Moonlight Baby Cradle; column 4: Soft Sky Bassinet; column 5: Tiny Nest Rocking Cradle.
+ROW 2: column 1: Little Star Nursery Bed; column 2: Dreamy Day Baby Bassinet; column 3: Cloud Comfort Cradle; column 4: Little Moon Bedside Bassinet; column 5: Cotton Nest Baby Cradle.
+ROW 3: column 1: Gentle Dreams Nursery Bassinet; column 2: Tiny Cloud Rocking Bed; column 3: Little Lullaby Baby Cradle; column 4: Moonbeam Nursery Bassinet; column 5: Soft Dawn Baby Cradle.
+ROW 4: column 1: Little Nest Travel Bassinet; column 2: Starry Night Cradle; column 3: Cosy Corner Baby Bassinet; column 4: Dreamland Nursery Cradle; column 5: Little Sunshine Bassinet.
+ROW 5: column 1: Cotton Cloud Nursery Bed; column 2: Newborn Nest Bassinet; column 3: Sweet Dreams Rocking Cradle; column 4: Little Haven Nursery Bassinet; column 5: Cloud Nine Baby Cradle.
+Cradles and bassinets photographed empty, minimal bedding, no infant, no piled soft toys; sturdy realistic frames. Each style must be distinct: rocking wooden cradle, woven bassinet, metal wheeled cradle, mesh travel cot as appropriate to each name.
+Square 5x5 regular grid, highest square resolution.

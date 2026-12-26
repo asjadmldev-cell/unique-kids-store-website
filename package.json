@@ -1,0 +1,74 @@
+{
+  "name": "unique-kids-zone",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.7.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.15 <23",
+    "npm": ">=10"
+  },
+  "scripts": {
+    "dev": "next dev --webpack",
+    "build": "prisma generate && next build --webpack",
+    "start": "next start",
+    "lint": "eslint . --max-warnings=0",
+    "typecheck": "prisma generate && next typegen && tsc --noEmit",
+    "test": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "test:db": "node scripts/test-database.mjs",
+    "test:http": "node scripts/test-http.mjs",
+    "test:e2e": "playwright test",
+    "db:generate": "prisma generate",
+    "db:validate": "prisma validate",
+    "db:migrate": "node scripts/require-database.mjs && prisma migrate dev",
+    "db:deploy": "node scripts/require-database.mjs && prisma migrate deploy",
+    "db:seed": "node scripts/require-database.mjs && prisma db seed",
+    "check": "npm run db:validate && npm run lint && npm run typecheck && npm test && npm run build",
+    "admin:setup": "node scripts/setup-local-admin.mjs",
+    "test:admin": "node --import tsx scripts/test-admin.ts",
+    "catalog:demo": "tsx scripts/seed-demo-catalog.ts --local-demo"
+  },
+  "overrides": {
+    "@prisma/config": {
+      "effect": "3.22.1"
+    },
+    "prisma": {
+      "mysql2": "3.27.0"
+    }
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "@radix-ui/react-slot": "1.5.5",
+    "better-auth": "1.7.32",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "decimal.js": "10.6.0",
+    "dotenv": "18.0.10",
+    "lucide-react": "1.96.0",
+    "next": "16.5.3",
+    "pg": "8.23.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1",
+    "tailwind-merge": "3.7.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.8",
+    "@types/pg": "8.23.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "eslint": "9.39.5",
+    "eslint-config-next": "16.5.3",
+    "prisma": "7.10.1",
+    "tailwindcss": "4.3.5",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "4.1.12"
+  }
+}

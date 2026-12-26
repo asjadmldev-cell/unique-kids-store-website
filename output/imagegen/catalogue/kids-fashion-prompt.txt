@@ -1,0 +1,9 @@
+Use case: product-mockup. Generate ONE high-resolution SQUARE photography sprite sheet: EXACTLY 5 columns by 5 rows, 25 equal square cells. Each cell contains a standalone photorealistic ecommerce product photo on a pure white background. No visible grid lines. No text, typography, watermarks, branding or people. Soft studio light and realistic physical materials. Center each full product inside its equal cell with 15 percent white safety margin; nothing crosses into neighboring cells. The items must remain separate and varied. Precisely obey this row-major placement:
+Category: Kids Fashion.
+ROW 1: column 1: Cloud Soft Baby Sleepsuit & Socks; column 2: Cloud Soft Cotton Sleepsuit; column 3: Little Bear Hoodie; column 4: Sunny Days T-Shirt Set; column 5: Tiny Explorer Joggers.
+ROW 2: column 1: Rosy Bunny Sweatshirt; column 2: Everyday Cotton Romper; column 3: Starry Night Pyjama Set; column 4: Playtime Cotton Shorts; column 5: Rainbow Stripe T-Shirt.
+ROW 3: column 1: Little Adventurer Tracksuit; column 2: Cosy Winter Sweatshirt; column 3: Garden Party Cotton Dress; column 4: Tiny Toes Cotton Leggings; column 5: Weekend Play Dungarees.
+ROW 4: column 1: Little Star Bodysuit Set; column 2: Junior Classic Polo Shirt; column 3: Soft Denim Look Joggers; column 4: Sleepy Moon Night Suit; column 5: Everyday Playwear Bundle.
+ROW 5: column 1: Rosy Cotton Top; column 2: Sunny Picnic Outfit Set; column 3: Little Cloud Cardigan; column 4: Comfy Cotton Co-ord Set; column 5: Junior Explorer Jacket.
+Baby and young children's clothing ONLY: neatly arranged flat lays or invisible-mannequin product photographs. Never show a child or human body. Soft fabric texture, visible seams, tasteful pastel or warm natural colours.
+The final picture must be a perfectly regular square 5x5 atlas with 25 images, not a single scene.

@@ -1,0 +1,9 @@
+Use case: product-mockup. ONE high-resolution square studio photography sprite atlas, EXACTLY 5 columns by 5 rows of equal-sized square cells. 25 independent catalog product photos. Pure white backgrounds, soft small realistic contact shadows. Each full item is centered within its own cell, 15% white padding on all sides, never crossing a cell boundary. No text labels, no brand names, no watermarks, no borders, no people. Real fabric, wood and plastic textures, realistic physical objects, professional ecommerce photography not illustrations. Exact row-major placement:
+Category: Games & Activities.
+ROW 1: column 1: Family Fun Board Game; column 2: Animal Memory Match Cards; column 3: Junior Ludo Play Set; column 4: Colour Quest Board Game; column 5: Little Learner Dominoes.
+ROW 2: column 1: Family Puzzle Challenge; column 2: Junior Strategy Game; column 3: Picture Match Card Set; column 4: Rainbow Snakes and Ladders; column 5: Mini Travel Board Games.
+ROW 3: column 1: Animal Bingo Activity Set; column 2: Junior Maze Challenge; column 3: Shape Match Memory Game; column 4: Family Playtime Game Box; column 5: Little Detective Card Game.
+ROW 4: column 1: Colour Sorting Challenge; column 2: Junior Word Builder Game; column 3: Pocket Puzzle Activity Kit; column 4: Happy Numbers Board Game; column 5: Junior Chess Starter Set.
+ROW 5: column 1: Story Builder Activity Cards; column 2: Colourful Stacking Challenge; column 3: Family Weekend Game Set; column 4: Tiny Explorer Matching Game; column 5: First Games Gift Box.
+Every product differs in silhouette, details and tasteful colourway, matched to its name. Keep each entire object inside its own equal square cell.
+Square 5x5 regular grid, highest square resolution.

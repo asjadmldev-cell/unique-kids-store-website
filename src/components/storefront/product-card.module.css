@@ -1,0 +1,86 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  padding: 5px;
+  border: 1px solid #e1e2e7;
+  border-radius: 11px;
+  background: #fff;
+  box-shadow: 0 7px 22px #20293808;
+}
+.card:hover { border-color: #c8c4ce; box-shadow: 0 10px 25px #20293812; transform: translateY(-2px); }
+.card :global(.product-card-image) {
+  padding: 8px;
+  border: 1px solid #f0f0f2;
+  border-radius: 9px;
+  background: #f9f9fa;
+}
+.card :global(.product-card-image > a) { display: flex; align-items: center; justify-content: center; aspect-ratio: 1.15; }
+.card :global(.product-card-image .product-art) { width: 82%; max-width: 290px; aspect-ratio: 1; mix-blend-mode: multiply; }
+.share, .card :global(.heart-button) {
+  position: absolute;
+  top: 8px;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 31px;
+  height: 32px;
+  border: 1px solid #f0f0f3;
+  border-radius: 8px;
+  background: #fff;
+  color: #263a54;
+  box-shadow: 0 2px 5px #22304706;
+  cursor: pointer;
+}
+.share { left: 8px; }
+.card :global(.heart-button) { right: 8px; }
+.share:hover, .card :global(.heart-button:hover), .card :global(.heart-button.liked) { color: #7b19a7; background: #f7effb; }
+.card :global(.product-card-body) { display: flex; flex-direction: column; flex: 1; padding: 11px 7px 3px; }
+.card :global(.product-card-body .product-name) {
+  display: block;
+  min-height: 0;
+  font-size: clamp(13px, 1vw, 18px);
+  line-height: 1.45;
+  font-weight: 750;
+  color: #16151b;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.card :global(.rating) { margin-top: 5px; min-height: 17px; }
+.card :global(.rating > small) { font-size: 9px; line-height: 1.3; color: #8a8390; }
+.card :global(.product-card-body .price) { align-items: center; gap: 6px; margin: 10px 0; margin-top: auto; padding-top: 10px; min-height: 38px; }
+.card :global(.price strong) { font-size: clamp(17px, 1.25vw, 23px); font-weight: 800; color: #111116; letter-spacing: -.4px; }
+.card :global(.price del) { font-size: 11px; font-weight: 600; color: #a19da8; }
+.card :global(.product-card-body .price > span) { display: inline-block; margin-left: auto; padding: 4px 6px; border-radius: 6px; background: #eafbf3; color: #009b68; font-size: 10px; font-weight: 800; text-transform: uppercase; white-space: nowrap; }
+.card :global(.product-card-body .add-to-cart) { height: 38px; font-size: 12px; font-weight: 650; gap: 8px; border: 1px solid #111; border-radius: 7px; background: #080808; color: #fff; cursor: pointer; }
+.card :global(.add-to-cart:hover) { background: #302438; border-color: #302438; }
+.card :global(.add-to-cart:disabled) { opacity: .5; cursor: not-allowed; }
+.card :is(a,button):focus-visible { outline: 2px solid #7b19a7; outline-offset: 2px; }
+.catalog :global(.home-product-grid) { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.catalog :global(.home-product-grid > .product-card:last-child) { display: flex; }
+.catalog :global(.discovery-section) { padding-block: 24px; }
+@media (max-width: 1200px) {
+  .catalog :global(.home-product-grid) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 850px) {
+  .catalog :global(.home-product-grid) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .catalog :global(.home-product-grid) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .card { padding: 4px; border-radius: 10px; }
+  .card :global(.product-card-image) { padding: 4px; }
+  .card :global(.product-card-image .product-art) { width: 90%; }
+  .card :global(.product-card-body) { padding: 9px 5px 3px; }
+  .card :global(.product-card-body .product-name) { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; white-space: normal; min-height: 36px; font-size: 12px; line-height: 1.5; }
+  .card :global(.rating > small) { font-size: 8px; }
+  .card :global(.product-card-body .price) { gap: 4px; margin-bottom: 8px; padding-top: 7px; }
+  .card :global(.price strong) { font-size: 16px; }
+  .card :global(.price del) { font-size: 9px; }
+  .card :global(.product-card-body .price > span) { font-size: 9px; padding: 3px 4px; }
+  .card :global(.product-card-body .add-to-cart) { height: 35px; font-size: 11px; gap: 5px; }
+  .share, .card :global(.heart-button) { top: 5px; width: 28px; height: 29px; }
+  .share { left: 5px; }
+  .card :global(.heart-button) { right: 5px; }
+  .card :global(.heart-button svg), .share svg { width: 16px; height: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .card { transition: none; } }

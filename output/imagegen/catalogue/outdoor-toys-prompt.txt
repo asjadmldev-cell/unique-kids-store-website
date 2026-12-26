@@ -1,0 +1,9 @@
+Use case: product-mockup. Generate ONE high-resolution SQUARE photography sprite sheet: EXACTLY 5 columns by 5 rows, 25 equal square cells. Each cell contains a standalone photorealistic ecommerce product photo on a pure white background. No visible grid lines. No text, typography, watermarks, branding or people. Soft studio light and realistic physical materials. Center each full product inside its equal cell with 15 percent white safety margin; nothing crosses into neighboring cells. The items must remain separate and varied. Precisely obey this row-major placement:
+Category: Outdoor Fun.
+ROW 1: column 1: Sunshine Three-Wheel Kids Scooter; column 2: Little Explorer Kick Scooter; column 3: Junior Balance Scooter; column 4: Sunny Day Garden Play Set; column 5: Park Adventure Scooter.
+ROW 2: column 1: First Ride Mini Scooter; column 2: Rainbow Outdoor Play Kit; column 3: Junior Sports Starter Set; column 4: Little Gardener Activity Set; column 5: Bubble Fun Outdoor Kit.
+ROW 3: column 1: Tiny Trails Scooter; column 2: Junior Beach Play Set; column 3: Active Play Ring Toss; column 4: Little Champion Ball Set; column 5: Mini Adventure Balance Bike.
+ROW 4: column 1: Garden Bowling Play Set; column 2: Weekend Picnic Play Kit; column 3: Happy Wheels Kick Scooter; column 4: Junior Outdoor Target Game; column 5: Splash Time Water Play Set.
+ROW 5: column 1: Little Sandcastle Builder Kit; column 2: Playground Adventure Scooter; column 3: Outdoor Discovery Bucket Set; column 4: Junior Cricket Starter Kit; column 5: Garden Hop Activity Set.
+Show actual physical children's products, not icons or cartoons. Colours can be cheerful, material surfaces must look photographic.
+The final picture must be a perfectly regular square 5x5 atlas with 25 images, not a single scene.
