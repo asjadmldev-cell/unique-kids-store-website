@@ -8,7 +8,7 @@ test("header preferences, location, updates and account destinations work", asyn
   await page.goto("/");
   const header = page.locator(".commerce-header");
   await expect(
-    header.getByRole("link", { name: "Vendor Login", exact: true }),
+    header.getByRole("link", { name: "Admin Login", exact: true }),
   ).toHaveAttribute("href", "/admin/login");
   await expect(
     header.getByRole("link", { name: "Track Your Order", exact: true }),
