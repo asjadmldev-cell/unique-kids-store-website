@@ -94,3 +94,13 @@ Product pages use a responsive gallery/details/purchase-panel layout, real image
 ## Photographic-style catalogue imagery
 
 At the user's request, created 325 AI-generated product illustrations using the built-in image_gen tool, packaged as thirteen 5 × 5 category atlases. Product names now map to individual compositions instead of repeating one category image across every product. Category navigation, category cards, listing artwork, product detail/gallery/full view, search, cart, wishlist, home accents and admin demo thumbnails use the same mapping. User-uploaded images retain priority. The product cards and detail pages disclose AI-generated imagery; these are not verified inventory photographs. The official logo and existing campaigns are preserved. Source PNGs are in `public/images/catalogue/`, prompts and ordering in `output/imagegen/catalogue/`. Tests were not run, following the user's instruction.
+
+## Deployment performance update
+
+- Storefront product atlases, six campaign images and the logo use committed WebP delivery copies. The 20 source PNGs total 41,824,055 bytes; the WebP copies total 3,319,256 bytes (92% smaller). Full image dimensions and original PNG files are preserved. This is an asset-size comparison, not an end-user speed benchmark.
+- `node scripts/optimize-store-images.mjs` regenerates content-hashed delivery assets and their URL manifest using Next.js's pinned Sharp dependency. Small 64px favicon and 180px Apple touch PNGs avoid downloading the full logo for browser icons. Hashed assets receive one-year immutable caching.
+- The shared catalogue provider reuses the bundled catalogue already in the client code instead of serializing all 325 products again in every page response. Published database records still pass through normally.
+- Deployments without a database can prerender public pages. Database-backed stores explicitly render per request, preserving current products and private customer sessions.
+- Product card links avoid bulk route prefetches across 100 homepage cards. Route loading UI keeps navigation responsive; login, OTP and logout requests have a 15-second timeout with a retry message rather than an indefinite wait.
+- Production SMS registration remains dependent on an SMS integration; this performance update does not enable or simulate it.
+- Automated tests were not run, following the user's instruction. The existing production HTTP checks now expect the optimized image paths.

@@ -27,6 +27,22 @@ import type { CustomerSession } from "@/features/storefront/customer-types";
 import { shopActions } from "@/features/storefront/store";
 import "./customer-login.css";
 
+async function authenticationRequest(url: string, body: Record<string, string>) {
+  try {
+    return await fetch(url, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(15_000),
+    });
+  } catch (error) {
+    if (error instanceof Error && ["TimeoutError", "AbortError"].includes(error.name)) {
+      throw new Error("The connection is taking too long. Please try again.");
+    }
+    throw error;
+  }
+}
+
 const CustomerContext = createContext<{
   user: CustomerSession | null;
   openLogin: () => void;
@@ -67,11 +83,7 @@ export function CustomerProvider({
     dialog.current?.close();
   }, [open]);
   async function logout() {
-    const response = await fetch("/api/auth/sign-out", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: "{}",
-    });
+    const response = await authenticationRequest("/api/auth/sign-out", {});
     if (!response.ok) throw Error("Could not sign out. Please try again.");
     setUser(null);
     shopActions.clearProfile();
@@ -138,11 +150,7 @@ export function CustomerLogin({ onClose }: { onClose?: () => void }) {
     setBusy(true);
     setError("");
     try {
-      const response = await fetch("/api/customer/otp", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "send", name, phone }),
-      });
+      const response = await authenticationRequest("/api/customer/otp", { action: "send", name, phone });
       const result = await response.json();
       if (!response.ok) {
         if (result.retryAfter) setResendIn(result.retryAfter);
@@ -165,11 +173,7 @@ export function CustomerLogin({ onClose }: { onClose?: () => void }) {
     setBusy(true);
     setError("");
     try {
-      const response = await fetch("/api/customer/otp", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ action: "verify", name, phone, code: otp }),
-      });
+      const response = await authenticationRequest("/api/customer/otp", { action: "verify", name, phone, code: otp });
       const result = await response.json();
       if (!response.ok) throw Error(result.error);
       signedIn(result.user);

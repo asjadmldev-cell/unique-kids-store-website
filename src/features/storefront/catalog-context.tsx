@@ -33,9 +33,9 @@ export function CatalogProvider({
   value,
   children,
 }: {
-  value: StoreCatalog;
+  value: Omit<StoreCatalog, "products" | "categories"> & Partial<Pick<StoreCatalog, "products" | "categories">>;
   children: React.ReactNode;
 }) {
-  return <Context.Provider value={value}>{children}</Context.Provider>;
+  return <Context.Provider value={{ ...value, products: value.products ?? products, categories: value.categories ?? categories }}>{children}</Context.Provider>;
 }
 export const useCatalog = () => useContext(Context);

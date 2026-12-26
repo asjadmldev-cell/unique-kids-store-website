@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import Image from "next/image";
+import { optimizedImageUrl } from "@/features/storefront/optimized-images";
 import { useEffect, useState } from "react";
 import {
   ArrowRight,
@@ -193,7 +194,7 @@ function SideCarousel({
         href={slide.href}
       >
         <Image
-          src={`/images/campaigns/${slide.image}-2027.png`}
+          src={optimizedImageUrl(`/images/campaigns/${slide.image}-2027.png`)}
           alt={slide.label}
           fill
           sizes="(max-width: 600px) 100vw, (max-width: 850px) 50vw, 32vw"
@@ -274,7 +275,7 @@ export function HomepageHero() {
         <div className="ukz-hero-scene ukz-banner-enter" key={index}>
           <div className="ukz-campaign-picture">
             <Image
-              src={`/images/campaigns/${slide.image}-2027.png`}
+              src={optimizedImageUrl(`/images/campaigns/${slide.image}-2027.png`)}
               alt={slide.label}
               fill
               sizes="(max-width: 850px) 100vw, 68vw"

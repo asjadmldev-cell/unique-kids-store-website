@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { optimizedImageUrl } from "@/features/storefront/optimized-images";
 export function BrandLogo({
   className = "",
   priority = false,
@@ -9,7 +10,7 @@ export function BrandLogo({
   return (
     <Image
       className={`official-logo ${className}`}
-      src="/brand/unique-kids-zone.png"
+      src={optimizedImageUrl("/brand/unique-kids-zone.png")}
       alt="Unique Kids Zone — Baby, Kids, Toys, Fashion & More"
       width={1536}
       height={1024}

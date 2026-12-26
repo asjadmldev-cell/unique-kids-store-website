@@ -76,7 +76,7 @@ try {
   assert.equal((html.match(/data-collection="/g) ?? []).length, 5);
   assert.equal((html.match(/<article class="product-card /g) ?? []).length, 100);
   assert.doesNotMatch(html, /New products for this collection are on their way/);
-  assert.match(html, /\/images\/catalogue\//);
+  assert.match(html, /\/images\/optimized\/catalogue\//);
   assert.match(html, /name="robots" content="noindex, nofollow"/);
   assert.equal(home.headers.get("x-content-type-options"), "nosniff");
   assert.equal(home.headers.get("x-frame-options"), "DENY");

@@ -1,6 +1,7 @@
 "use client";
 import { useCatalog } from "@/features/storefront/catalog-context";
 import { generatedLegacyImages } from "@/features/storefront/generated-product-images";
+import { optimizedImageUrl } from "@/features/storefront/optimized-images";
 import Link from "next/link";
 import {
   ArrowRight,
@@ -69,8 +70,9 @@ export function ProductArt({
   className?: string;
   style?: React.CSSProperties;
 }) {
-  const imageSource = src || generatedLegacyImages[index];
-  const atlasMatch = imageSource?.match(/^(\/images\/catalogue\/[a-z-]+\.png)#ukz-tile=(\d+)$/);
+  const originalSource = src || generatedLegacyImages[index];
+  const imageSource = originalSource ? optimizedImageUrl(originalSource) : undefined;
+  const atlasMatch = imageSource?.match(/^(\/images\/(?:optimized\/)?catalogue\/[a-z0-9.-]+\.(?:png|webp))#ukz-tile=(\d+)$/);
   const atlasIndex = atlasMatch ? Number(atlasMatch[2]) : -1;
   const isAtlas = atlasIndex >= 0 && atlasIndex < 25;
   return (
@@ -123,6 +125,7 @@ export function ProductCard({ product }: { product: Product }) {
       <div className="product-card-image">
         <Link
           href={`/products/${product.slug}`}
+          prefetch={false}
           aria-label={`View ${product.name}`}
         >
           <ProductArt
@@ -152,7 +155,7 @@ export function ProductCard({ product }: { product: Product }) {
         )}
       </div>
       <div className="product-card-body">
-        <Link href={`/products/${product.slug}`} className="product-name" title={product.name}>
+        <Link href={`/products/${product.slug}`} prefetch={false} className="product-name" title={product.name}>
           {product.name}
         </Link>
         {(product.live && !product.customerReviews) || product.reviews === 0 ? (

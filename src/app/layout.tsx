@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
+import { optimizedImageUrl } from "@/features/storefront/optimized-images";
 import "./globals.css";
 
 export const metadata: Metadata = {
   title: { default: "Unique Kids Zone — Little things. Big joy.", template: "%s | Unique Kids Zone" },
   description: "Discover toys, baby essentials, kids fashion and little everyday joys at Unique Kids Zone.",
   icons: {
-    icon: [{ url: "/brand/unique-kids-zone.png?v=1", type: "image/png" }],
-    shortcut: "/brand/unique-kids-zone.png?v=1",
-    apple: [{ url: "/brand/unique-kids-zone.png?v=1", type: "image/png" }],
+    icon: [{ url: optimizedImageUrl("/brand/favicon.png"), type: "image/png", sizes: "64x64" }],
+    shortcut: optimizedImageUrl("/brand/favicon.png"),
+    apple: [{ url: optimizedImageUrl("/brand/apple-touch-icon.png"), type: "image/png", sizes: "180x180" }],
   },
   robots: { index: false, follow: false },
 };
